@@ -1,5 +1,5 @@
-# Truck Plate Recognition System
-This is a truck plate recognition system designed for customs use. It takes an image of truck, processes the number plates, stores truck records in a MySQL database, and searches for approximate matches using a Levenshtein Distance algorithm optimized with a BK-Tree. 
+# Number Plates Recognition System
+This is a truck plate recognition system designed for customs department. It takes an image of vehicle, identifies and processes the number plates, stores truck records in a MySQL database, and searches for approximate matches using a Levenshtein Distance algorithm optimized with a BK-Tree. 
 
 ## Features
 - **Detection of Number Plates**: Uses Yolov8 to find the coordinates of number plates in an image. Also, the model is further fine-tuned on a custom dataset, which contain 300 images of vehicles for training and 100 images for evaluation.
@@ -191,3 +191,6 @@ Result (200) OK:
 
 ### GUI-based Interaction (Tkinter)
 ![Postman setup](images/gui.png)
+
+**Note:**
+The dataset is retrieved from Kaggle: https://www.kaggle.com/datasets/fareselmenshawii/license-plate-dataset
