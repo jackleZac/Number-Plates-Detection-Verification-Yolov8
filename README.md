@@ -15,7 +15,7 @@ EasyOCR is an open-source Python library designed for Optical Character Recognit
 **How it works**: EasyOCR uses deep learning models (like convolutional neural networks) trained to detect and recognize text. It first identifies areas in an image where text exists (text detection) and then decodes those areas into readable characters (text recognition).
 
 ## YOLOv8
-YOLOv8 is the latest version (as of now) of the "You Only Look Once" (YOLO) family of models, developed by Ultralytics. It’s a state-of-the-art object detection system, meaning it can identify and locate objects (like people, cars, or dogs) in images or videos in real-time. YOLOv8 builds on its predecessors with improved accuracy, speed, and versatility.
+YOLOv8 is the stable version (as of now) of the "You Only Look Once" (YOLO) family of models, developed by Ultralytics. It’s a state-of-the-art object detection system, meaning it can identify and locate objects (like people, cars, or dogs) in images or videos in real-time. YOLOv8 builds on its predecessors with improved accuracy, speed, and versatility.
 
 **How it works**: YOLOv8 uses a single neural network to scan an image once (hence "You Only Look Once") and predict both the bounding boxes around objects and the class of those objects (e.g., "cat," "car"). It’s fast because it doesn’t process the image multiple times like older methods.
 
@@ -142,7 +142,7 @@ The project structure includes the following files and directories:
 
 The server will start at ``http://localhost:5000`` in debug mode. Ensure XAMPP’s MySQL is running if using it
 
-### API Endpoints
+### API Endpoints (Tested with Postman)
 ***POST /api/scan_plate***
 - ***Description***: This route would receive an image, along with a max_distance of 2 sent by the frontend. It consists of several functionalities: 1) Detect a number plates, 2) extract texts from the number plates, 3) search for truck records matching the provided plate number within a specified Levenshtein Distance tolerance.
 
@@ -189,5 +189,5 @@ Result (200) OK:
 
 ![Postman setup](images/cj60551.png)
 
-### GUI-based Interaction
+### GUI-based Interaction (Tkinter)
 ![Postman setup](images/gui.png)
