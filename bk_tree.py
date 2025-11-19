@@ -1,5 +1,10 @@
-# This file contains the BK-Tree and Levenshtein Distance logic
+###############################################################################################
+#  This file contains the BK-Tree and Levenshtein Distance logic
+###############################################################################################
+
 def levenshtein_distance(s1, s2):
+    """
+    Computes the Levenshtein distance between two strings."""
     if len(s1) < len(s2):
         return levenshtein_distance(s2, s1)
     if len(s2) == 0:
@@ -16,6 +21,9 @@ def levenshtein_distance(s1, s2):
     return previous_row[-1]
 
 class BKTree:
+    """
+    Implements a BK-Tree for approximate string matching.
+    """
     def __init__(self, distance_func):
         self.distance_func = distance_func
         self.root = None

@@ -1,10 +1,15 @@
-# This file handles MySQL connections and queries
+###################################################################################################
+#  This file handles MySQL connections and queries
+###################################################################################################
+
 import mysql.connector
 from mysql.connector import Error
 from config import DB_CONFIG
 
 
 def get_db_connection():
+    """
+    Establishes and returns a connection to the MySQL database."""
     try:
         connection = mysql.connector.connect(**DB_CONFIG)
         return connection
@@ -14,6 +19,10 @@ def get_db_connection():
 
 
 def get_all_plates():
+    """
+    Retrieves all truck plate numbers from the database.
+    Returns a list of plate numbers.
+    """
     connection = get_db_connection()
     if not connection:
         return []

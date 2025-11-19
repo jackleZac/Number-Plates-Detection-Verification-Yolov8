@@ -1,4 +1,7 @@
-# Entry point, initializes Flask app
+####################################################################
+#  Entry point, initializes Flask app
+####################################################################
+
 from flask import Flask
 from threading import Thread
 from bk_tree import BKTree, levenshtein_distance
